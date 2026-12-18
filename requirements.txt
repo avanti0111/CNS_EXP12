@@ -1,0 +1,16 @@
+# ============================================================
+# Cryptography Lab - Experiment 12
+# Python Dependencies
+# ============================================================
+
+# Cryptographic library used for AES encryption/decryption
+pycryptodome>=3.20.0,<4.0.0
+
+# ============================================================
+# Python Version
+# ============================================================
+# Recommended: Python 3.11+
+#
+# Installation:
+# python -m pip install -r requirements.txt
+# ============================================================
